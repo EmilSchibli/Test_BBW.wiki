@@ -83,6 +83,8 @@ Nutzung von Farbpaletten und Typografie-Richtlinien.
 ### Dokumentation:
 Beschreibung des Stylings und Layouts im Wiki.
 Regelmäßige Updates und Ergänzungen der Dokumentation, um Änderungen zu reflektieren.
+![grafik](https://github.com/EmilSchibli/Test_BBW/assets/171949692/ae596887-067e-440a-ac94-e931b77ca118)
+
 # [5. Webauftritt veröffentlichen]
 
 ## Aufgabe
